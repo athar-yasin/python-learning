@@ -1,3 +1,12 @@
+"""
+PROJECT: message encoder🔒 & decoder🔑
+DESCRIPTION:
+  a security utility designed to encode a plain text message into
+  secret,unreadable cipher text.if you want to decode the message'
+  just select the decode option and paste your text,and it wll 
+  decode it back to their origonal form.
+  it is perfect for protecting message privacy..
+"""
 # This program can encode or decode a full paragraph or multiple lines
 
 # Ask user what they want to do

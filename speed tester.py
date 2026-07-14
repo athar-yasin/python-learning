@@ -1,3 +1,8 @@
+"""PROJECT: internet speed tester
+DESCRIPTION:
+this script measures your network connection's ping (latency)'
+download speed' and upload speed in Mbps by using the "speedtest-cli" library.
+"""
 import speedtest
 
 def test_speed():

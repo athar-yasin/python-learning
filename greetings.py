@@ -1,3 +1,9 @@
+"""PROJECT:Greeting Assistant
+DESCRIPTIOIN:
+  a simple user interaction script that takes user name as input and greet according to that current time.
+  it will display messages like "Good morning","good evening","good night"
+  if the currernt time is later than 12 am it wll show a sleep remainder....
+"""
 import time
 
 name = input("Enter your name: ")

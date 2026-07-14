@@ -1,3 +1,10 @@
+"""PROJECT: Age Calculator📅
+DESCRIPTION:
+this script calculates your exact age in years,months,week,days,hoursand minutes.
+you have to enter your birth year,birth month and birth date.
+it calculates your age by using built-in datetime module.
+"""
+
 from datetime import datetime
 
 # input section
