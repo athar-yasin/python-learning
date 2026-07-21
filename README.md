@@ -36,13 +36,11 @@ Welcome to my repository! This is a dedicated space where I document my progress
 
 ---
 
-   ```
- ## Password checker
- A python script that validates a user's password based on specfic security criteria.
- ### Features
- * Checks if the password contains uppercase letters.
- * Checks if the password contains lowercase letters.
- * Checks if the password contains numeric digits.
- ## How to run
-  '''bash
-  python password_checker.py
+ 5. 🔐 [pasword_strength_checker.py](./pasword_strength_checker.py)
+
+* **What it does:** Validates a user's password based on specific security criteria.
+* **How it works:** Checks if the password contains uppercase letters, lowercase letters, and numeric digits.
+
+### How to run
+```bash
+python pasword_strength_checker.py
