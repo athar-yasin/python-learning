@@ -3,6 +3,13 @@
 Welcome to my repository! This is a dedicated space where I document my progress, problem-solving skills, and logic building as I learn Python. Each script focuses on practical automation, user interaction, or encryption.
 
 ---
+## 🛠️ How to Run These Projects
+
+1. Ensure you have **Python 3** installed on your operating system.
+2. Clone or download this repository folder.
+3. Open your terminal window, change directories to this folder, and run a script using:
+   ```bash
+   python "filename.py"
 
 ## 📂 Project Showcase
 
@@ -29,13 +36,6 @@ Welcome to my repository! This is a dedicated space where I document my progress
 
 ---
 
-## 🛠️ How to Run These Projects
-
-1. Ensure you have **Python 3** installed on your operating system.
-2. Clone or download this repository folder.
-3. Open your terminal window, change directories to this folder, and run a script using:
-   ```bash
-   python "filename.py"
    ```
  ## Password checker
  A python script that validates a user's password based on specfic security criteria.
