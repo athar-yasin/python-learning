@@ -41,6 +41,10 @@ Welcome to my repository! This is a dedicated space where I document my progress
 * **What it does:** Validates a user's password based on specific security criteria.
 * **How it works:** Checks if the password contains uppercase letters, lowercase letters, and numeric digits.
 
-### How to run
-```bash
-python pasword_strength_checker.py
+----
+
+### 6. 💰 [personal_expense_tracker.py](./personal_expense_tracker.py)
+* **What it does:** Logs, categorizes, and monitors daily spending and budget totals.
+* **How it works:** Prompts the user for spending amounts and categories, processes total expenditures, and presents a structured financial summary in the terminal.
+
+----
