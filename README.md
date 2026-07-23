@@ -43,7 +43,7 @@ Welcome to my repository! This is a dedicated space where I document my progress
 
 ----
 
-### 6. 💰 [personal_expense_tracker.py](./personal_expense_tracker.py)
+### 6. 💰 [personal_expence_tracker.py](./personal_expense_tracker.py)
 * **What it does:** Logs, categorizes, and monitors daily spending and budget totals.
 * **How it works:** Prompts the user for spending amounts and categories, processes total expenditures, and presents a structured financial summary in the terminal.
 
