@@ -48,3 +48,11 @@ Welcome to my repository! This is a dedicated space where I document my progress
 * **How it works:** Prompts the user for spending amounts and categories, processes total expenditures, and presents a structured financial summary in the terminal.
 
 ----
+### 7. 📊 [expense_tracker_updated.py](./expense_tracker_updated.py)
+* **What it does:** An advanced personal finance manager with full CRUD functionality, category filtering, and spending insights.
+* **Key Features:**
+  * ➕ **Add & Delete:** Log new expenses or remove old entries cleanly.
+  * 👁️ **View & Total:** Display all recorded transactions and compute total spending instantly.
+  * 🔍 **Category Search:** Filter expenses to see spending in specific categories.
+  * 🏆 **Highest Expense:** Automatically isolates and displays your single largest expense.
+  * 🛡️ **Robust Architecture:** Built with cleaner modular structure and comprehensive error handling for smooth user input.
